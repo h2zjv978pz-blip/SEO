@@ -1,0 +1,6 @@
+{
+  "name": "SEO Genius AI",
+  "description": "An AI-powered Website Audit and SEO Analysis Platform. Instantly analyze SEO scores, track improvement roadmap, audit keywords, and perform competitor comparisons, all powered securely by backend Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

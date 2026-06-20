@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Star Sparkle 1 -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M38,32 C38,32 40,35 41,35 C42,35 44,32 44,32 C44,32 41,31 41,29 C41,31 38,32 38,32 Z" />
+    <!-- Star Sparkle 2 (Main) -->
+    <path
+        android:fillColor="#FF818CF8"
+        android:pathData="M72,24 C72,24 75,28 77,28 C79,28 82,24 82,24 C82,24 79,23 77,20 C77,23 72,24 72,24 Z" />
+    
+    <!-- Loupe Lens and SEO Chart Frame -->
+    <path
+        android:strokeColor="#FF6366F1"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M48,48 M48,36 C57.389,36 65,43.611 65,53 C65,62.389 57.389,70 48,70 C38.611,70 31,62.389 31,53 C31,43.611 38.611,36 48,36 Z" />
+    <!-- Loupe Handle -->
+    <path
+        android:strokeColor="#FF818CF8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M60,65 L75,80" />
+    <!-- Ascending SEO Graph Arrow Inside and Cutting Through Lens -->
+    <path
+        android:strokeColor="#FF34D399"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,58 L45,51 L51,55 L61,44" />
+    <!-- Ascending SEO Arrow Tip -->
+    <path
+        android:fillColor="#FF34D399"
+        android:pathData="M56,44 L61,44 L61,49 Z" />
+</vector>
